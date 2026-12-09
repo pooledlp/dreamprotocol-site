@@ -1,0 +1,75 @@
+{
+  "version": "2026-12-09",
+  "status": "internal-review-only",
+  "currency": "USD",
+  "sales_enabled": false,
+  "assumptions": {
+    "platform_fee_rate": 0.06,
+    "creator_commission_rate": 0.08,
+    "returns_reserve_rate": 0.05,
+    "fixed_processing_per_order": 0.3,
+    "target_contribution_rate_before_ads": 0.3,
+    "landed_cost_includes": "product, packaging, inbound/import costs, US fulfillment and delivery"
+  },
+  "products": [
+    {
+      "id": "monthly-planner-12",
+      "name": "12-book monthly productivity planner set",
+      "category": "workspace",
+      "provisional_retail_price": 36.99,
+      "max_delivered_supplier_cost": 18.56,
+      "evidence": "Prior TikTok snapshots: 151 and 530 lifetime sales; video views not transaction proof",
+      "video_hook": "Stop carrying an entire year around. Carry only the month you're living in.",
+      "verification": [
+        "Fresh 7-day US sales evidence",
+        "Domestic print/fulfillment quote and inventory",
+        "Original/licensed planner design",
+        "Paper/print quality and calendar accuracy",
+        "Tracking and 3-5 day dispatch capability"
+      ],
+      "status": "supplier-validation-required"
+    },
+    {
+      "id": "woven-hanging-basket",
+      "name": "Three-tier woven over-door storage baskets",
+      "category": "home-organization",
+      "provisional_retail_price": 16.99,
+      "max_delivered_supplier_cost": 8.36,
+      "evidence": "Prior tracker reported 2,008 estimated daily sales during Cyber Monday; promotional effect likely",
+      "video_hook": "This empty door gave me three extra shelves in 10 seconds.",
+      "verification": [
+        "Fresh non-promotion purchase velocity",
+        "US inventory and delivered price <= $8.36",
+        "Door-clearance and mounting compatibility",
+        "Stitching/load test and item measurements",
+        "Package dimensions and tracked shipping"
+      ],
+      "status": "supplier-validation-required"
+    },
+    {
+      "id": "tear-away-microfiber",
+      "name": "Reusable tear-away microfiber cleaning roll",
+      "category": "kitchen-home",
+      "provisional_retail_price": 11.99,
+      "max_delivered_supplier_cost": 5.81,
+      "evidence": "Prior tracker estimated 970 daily sales, but Walmart pricing near $8.97-$11.98",
+      "video_hook": "One roll. Clean it, wash it, use it again.",
+      "verification": [
+        "Fresh SKU-level transaction evidence",
+        "Delivered price <= $5.81",
+        "Cloth-count and actual reusability after washes",
+        "Absorbency and lint-release testing",
+        "US stock and tracked shipping"
+      ],
+      "status": "supplier-validation-required"
+    }
+  ],
+  "launch_rules": [
+    "No public product listings until express approval of specific products and final prices",
+    "No inventory or supplier purchases without express approval",
+    "No publication, social posts or paid campaigns without express approval",
+    "Reject unsupported performance/medical/environmental claims",
+    "Require product-specific compliance, labeling, IP, returns and shipping review",
+    "Confirm payment capture, order tracking, customer support and refund workflow before accepting orders"
+  ]
+}
