@@ -1,0 +1,54 @@
+/* Dream Protocol / Graphite design system. Keep product-specific interfaces intact. */
+:root {
+  --dp-graphite:#111216;
+  --dp-panel:#1a1c22;
+  --dp-ink:#202127;
+  --dp-muted:#575b66;
+  --dp-line:#d9dbe2;
+  --dp-accent:#6254b5;
+  --dp-paper:#f7f7f9;
+  --dp-radius:12px;
+  --dp-text-floor:12px;
+}
+body .site-header {background:rgba(17,18,22,.97);border-color:#30323b;color:#f5f5f7}
+body .site-header .brand {color:#f5f5f7;gap:0;letter-spacing:-.055em}
+body .site-header .brand-light {color:#c0bbd5}
+body .site-header .brand small {color:#b2b1bc;letter-spacing:.13em}
+body .site-header .nav-wrap {gap:24px;min-height:64px}
+body .site-header #primary-nav a {color:#c6c6d0;font-weight:500}
+body .site-header #primary-nav a:is(:hover,[aria-current=page]) {color:#fff;box-shadow:none}
+body .site-header .nav-status {display:none}
+body .site-header .menu-button {color:#f5f5f7}
+body .site-header .menu-button span:not(.sr-only) {background:#f5f5f7}
+body .site-header .nav-wrap>.button {background:#f4f3f7;color:#18191f;border:1px solid #f4f3f7;border-radius:8px}
+body .site-header .nav-wrap>.button:hover {background:#dedbe9;color:#18191f}
+body main h1,body main h2,body main h3 {text-wrap:balance}
+body main :is(p,li,dd) {overflow-wrap:break-word}
+body main :is(.service-card,.industry-card,.guide-card,.monthly-plan-card,.cg-card) {border-radius:var(--dp-radius)}
+body main :is(.service-card,.industry-card,.guide-card,.monthly-plan-card,.cg-card):hover {border-color:#9288ca}
+body main :is(.service-card-visual,.guide-art) {background-color:#24252f;background-image:radial-gradient(ellipse at 72% 18%,#4a425f 0%,transparent 55%),linear-gradient(140deg,#292b35,#111216)}
+body main .service-card-visual :is(small,.service-orbit b) {color:#e8e4f6}
+body main .service-card-visual .service-gridline {opacity:.22}
+body main .service-card-visual .service-orbit {border-color:#8d83b2}
+body main .service-card-visual .service-pulse i {background:#b1a6ed}
+body main :is(input,textarea,select) {max-width:100%;min-width:0}
+body main :is(button,input,select,textarea) {scroll-margin-top:100px}
+body :is(a,button,input,select,textarea,summary):focus-visible {outline:3px solid #8674e8;outline-offset:4px}
+body .site-header :is(a,button):focus-visible,body footer a:focus-visible {outline-color:#c6b8ff}
+body footer {background:#111216;color:#ececf0;border-color:#30323b}
+body footer :is(.footer-bottom,.footer-command) {border-color:#343640}
+body footer .brand {color:#f5f5f7;gap:0}
+body footer .brand-light {color:#c0bbd5}
+body footer :is(p,a,small,.footer-bottom,.footer-command span) {color:#c4c4ce}
+body footer a:hover {color:#fff}
+@media(max-width:850px){
+ body .site-header .nav-wrap {gap:12px}
+ body .site-header #primary-nav {background:#17181e;border-color:#343640}
+ body .site-header #primary-nav a {min-height:44px}
+ body main :is(.hero-actions,.actions) {gap:12px}
+ body main :is(.input-row,.website-form,.demo-panel) {min-width:0}
+}
+@media(prefers-reduced-motion:reduce){
+ html {scroll-behavior:auto}
+ body *,body *::before,body *::after {animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
